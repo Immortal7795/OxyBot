@@ -1,7 +1,7 @@
 {
     "_cache": {
         "Combat": {
-            "Auto Exeta (AOE)": {
+            "Auto AOE": {
                 "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/AOESpell.lua",
                 "description": "AOE and Single Target plus smarter targeting V2",
                 "author": "Immortal",
