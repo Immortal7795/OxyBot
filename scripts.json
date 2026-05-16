@@ -1,169 +1,161 @@
 {
     "_cache": {
         "Combat": {
-            "AOE & Single Target": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/AOESpell.lua",
-                "description": "Auto attack with spell/rune modes, AOE switching and smarter targeting",
+            "Auto Exeta (AOE)": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/AOESpell.lua",
+                "description": "AOE and Single Target plus smarter targeting V2",
                 "author": "Immortal",
                 "enabled": false
             },
-            "Exeta Res": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Exeta.lua",
-                "description": "Casts exeta res while attacking monsters",
+            "Auto Exeta": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/Exeta.lua",
+                "description": "Exeta res based on monster attacking you",
                 "author": "Immortal",
                 "enabled": false
             },
-            "Exeta Amp": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/ExetaAmp.lua",
-                "description": "Casts exeta amp when monster is in melee range",
+            "Auto Amp": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/ExetaAmp.lua",
+                "description": "Exeta amp for monsters on distance",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "ROF": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/ROF.lua",
+                "description": "Ring of Fire spell automation",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "ROP": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/ROP.lua",
+                "description": "Ring of Protection spell automation",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "SSA": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/SSA.lua",
+                "description": "Strong Shielding Amulet automation",
                 "author": "Immortal",
                 "enabled": false
             }
         },
         "Healing": {
             "Heal Script": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/HealScript.lua",
-                "description": "Auto healing spell + configurable HP/MP panels for items and spells",
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/HealScript.lua",
+                "description": "Advanced healing script with HP/MP thresholds",
                 "author": "Immortal",
                 "enabled": false
             },
-            "Party Heal": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/PartyHealing.lua",
-                "description": "Heals party members with sio based on configurable HP%",
-                "author": "Immortal",
-                "enabled": false
-            },
-            "Sio Friend": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Sio.lua",
-                "description": "Casts exura sio on friends below set HP%",
-                "author": "Immortal",
-                "enabled": false
-            }
-        },
-        "Equipment": {
-            "Buy ROF": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/ROF.lua",
-                "description": "Automatically buys Ring of Fire if not equipped",
-                "author": "Immortal",
-                "enabled": false
-            },
-            "Buy ROP": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/ROP.lua",
-                "description": "Automatically buys Ring of Protection if not equipped",
-                "author": "Immortal",
-                "enabled": false
-            },
-            "Buy SSA": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/SSA.lua",
-                "description": "Automatically buys Stone Skin Amulet if not equipped",
-                "author": "Immortal",
-                "enabled": false
-            }
-        },
-        "Looting": {
-            "Reward Chest Loot": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/AutoRewardChest.lua",
-                "description": "Auto-loots reward chest into configured backpacks",
-                "author": "Immortal",
-                "enabled": false
-            },
-            "Orb & Box Collector": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Orb_Box.lua",
-                "description": "Automatically walks on orbs and monster boxes with CaveBot toggle",
-                "author": "Immortal",
-                "enabled": false
-            },
-            "Stack Items": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/StackItems.lua",
-                "description": "Automatically stacks all stackable items in inventory",
-                "author": "Immortal",
-                "enabled": false
-            }
-        },
-        "Economy": {
-            "Auto Sell": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/AutoSell.lua",
-                "description": "Auto-sells items using Gold Key and Token Key",
-                "author": "Immortal",
-                "enabled": false
-            },
-            "Exchange Tokens": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Exchange%20Token.lua",
-                "description": "Exchanges tokens automatically when above 1000",
-                "author": "Immortal",
-                "enabled": false
-            }
-        },
-        "Gathering": {
-            "Auto Fishing": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Fishing.lua",
-                "description": "Auto fishing for normal and boss tiles with whitelist",
-                "author": "Mohamed",
-                "enabled": false
-            }
-        },
-        "Consumables": {
-            "Potions & Fishes": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Potion%26Fish.lua",
-                "description": "Auto uses EXP/Loot/Buff/Leech potions and fishes",
-                "author": "Immortal",
-                "enabled": false
-            },
-            "DragonFruit": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Dragonfruit.lua",
-                "description": "Automatically uses DragonFruit when available in inventory",
-                "author": "Immortal",
-                "enabled": false
-            },
-            "Stamina Refill": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Stamina.lua",
-                "description": "Auto uses stamina items when stamina drops below threshold",
+            "Sio": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/Sio.lua",
+                "description": "Casts Sio (healing) on party members based on HP",
                 "author": "Immortal",
                 "enabled": false
             }
         },
         "Utility": {
+            "Stack Items": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/StackItems.lua",
+                "description": "Automatically stacks all items in your inventory",
+                "author": "Immortal",
+                "enabled": false
+            },
             "Attributes Alarm": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Attri.lua",
-                "description": "Alarm and tile marker when attribute missiles appear",
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/Attri.lua",
+                "description": "Makes sure you never miss an attribute again",
                 "author": "xii_",
                 "enabled": false
             },
             "Boss Timer": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/bosses_script.lua",
-                "description": "Live boss timer overlay from Boss Check window",
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/bosses_script.lua",
+                "description": "Never miss a boss again",
                 "author": "Immortal",
                 "enabled": false
             },
-            "Arrow Exiva": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/exivawitharrow.lua",
-                "description": "Points arrow in direction of exiva target",
+            "Exchange Tokens": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/Exchange%20Token.lua",
+                "description": "Exchanges all your tokens on point",
                 "author": "Immortal",
                 "enabled": false
             },
-            "Explorer Points": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/explorer.lua",
-                "description": "Auto uses and marks explorer points on map",
+            "Auto Sell": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/AutoSell.lua",
+                "description": "Automatically sells items to NPC",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Stamina": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/Stamina.lua",
+                "description": "Monitors and manages stamina automatically",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Fishing": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/Fishing.lua",
+                "description": "Automated fishing bot",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Potion & Fish": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/Potion%26Fish.lua",
+                "description": "Combined potion usage and fishing automation",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Dragonfruit": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/Dragonfruit.lua",
+                "description": "Automatically uses dragonfruit items",
                 "author": "Immortal",
                 "enabled": false
             }
         },
-        "Party": {
-            "Auto Party": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Party.lua",
-                "description": "Full party manager: auto invite, join, leave, share XP, leader list",
-                "author": "Lee",
+        "Automation": {
+            "Auto Reward Chest": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/AutoRewardChest.lua",
+                "description": "Automatically opens reward chests",
+                "author": "Immortal",
                 "enabled": false
             },
-            "Auto Accept Party": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/AcceptPT.lua",
-                "description": "Automatically accepts party invites from nearby players",
+            "Arrow Exiva": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/exivawitharrow.lua",
+                "description": "Points arrow in direction of exiva target",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Orb and Box": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/Orb_Box.lua",
+                "description": "Automatically walks on orbs and monster boxes",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Explorer": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/explorer.lua",
+                "description": "Automated map exploration script",
+                "author": "Immortal",
+                "enabled": false
+            }
+        },
+        "PartyStuff": {
+            "Auto Party": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/AcceptPT.lua",
+                "description": "Automatically sets party invite and join",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Party Script": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/Party.lua",
+                "description": "Advanced party management and coordination",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Party Heal": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/PartyHealing.lua",
+                "description": "Heals party members based on 90% HP",
                 "author": "Immortal",
                 "enabled": false
             },
             "Auto Follow": {
-                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/AutoFollow.lua",
-                "description": "Automatically follows the party leader",
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/refs/heads/main/AutoFollow.lua",
+                "description": "Automatically follows the leader",
                 "author": "Immortal",
                 "enabled": false
             }
