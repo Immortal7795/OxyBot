@@ -1,94 +1,170 @@
 {
     "_cache": {
         "Combat": {
-            "Auto Exeta": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/ExetaRes.lua",
-                "description": "Exeta res based on monster attacking you",
-                "author": "Kratos",
+            "AOE & Single Target": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/AOESpell.lua",
+                "description": "Auto attack with spell/rune modes, AOE switching and smarter targeting",
+                "author": "Immortal",
                 "enabled": false
             },
-              "Auto RP Shield": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/UtamoRP.lua",
-                "description": "Casts utamo on and off based of values",
-                "author": "Madicinal",
+            "Exeta Res": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Exeta.lua",
+                "description": "Casts exeta res while attacking monsters",
+                "author": "Immortal",
                 "enabled": false
             },
-              "Attack Leader Targets": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/McatkLeaderTarget.lua",
-                "description": "Automatically Attacks what your leader is attacking",
-                "author": "saad",
+            "Exeta Amp": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/ExetaAmp.lua",
+                "description": "Casts exeta amp when monster is in melee range",
+                "author": "Immortal",
+                "enabled": false
+            }
+        },
+        "Healing": {
+            "Heal Script": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/HealScript.lua",
+                "description": "Auto healing spell + configurable HP/MP panels for items and spells",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Party Heal": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/PartyHealing.lua",
+                "description": "Heals party members with sio based on configurable HP%",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Sio Friend": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Sio.lua",
+                "description": "Casts exura sio on friends below set HP%",
+                "author": "Immortal",
+                "enabled": false
+            }
+        },
+        "Equipment": {
+            "Buy ROF": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/ROF.lua",
+                "description": "Automatically buys Ring of Fire if not equipped",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Buy ROP": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/ROP.lua",
+                "description": "Automatically buys Ring of Protection if not equipped",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Buy SSA": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/SSA.lua",
+                "description": "Automatically buys Stone Skin Amulet if not equipped",
+                "author": "Immortal",
+                "enabled": false
+            }
+        },
+        "Looting": {
+            "Reward Chest Loot": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/AutoRewardChest.lua",
+                "description": "Auto-loots reward chest into configured backpacks",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Orb & Box Collector": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Orb_Box.lua",
+                "description": "Automatically walks on orbs and monster boxes with CaveBot toggle",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Stack Items": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/StackItems.lua",
+                "description": "Automatically stacks all stackable items in inventory",
+                "author": "Immortal",
+                "enabled": false
+            }
+        },
+        "Economy": {
+            "Auto Sell": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/AutoSell.lua",
+                "description": "Auto-sells items using Gold Key and Token Key",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Exchange Tokens": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Exchange%20Token.lua",
+                "description": "Exchanges tokens automatically when above 1000",
+                "author": "Immortal",
+                "enabled": false
+            }
+        },
+        "Gathering": {
+            "Auto Fishing": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Fishing.lua",
+                "description": "Auto fishing for normal and boss tiles with whitelist",
+                "author": "Mohamed",
+                "enabled": false
+            }
+        },
+        "Consumables": {
+            "Potions & Fishes": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Potion%26Fish.lua",
+                "description": "Auto uses EXP/Loot/Buff/Leech potions and fishes",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "DragonFruit": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Dragonfruit.lua",
+                "description": "Automatically uses DragonFruit when available in inventory",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Stamina Refill": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Stamina.lua",
+                "description": "Auto uses stamina items when stamina drops below threshold",
+                "author": "Immortal",
                 "enabled": false
             }
         },
         "Utility": {
-            "Auto Magic Wall": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/MagicWall.lua",
-                "description": "Mark tile with f11 to auto cast mwall",
-                "author": "Astro",
+            "Attributes Alarm": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Attri.lua",
+                "description": "Alarm and tile marker when attribute missiles appear",
+                "author": "xii_",
                 "enabled": false
             },
-            "Auto Wild Growth": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/WildGrowth.lua",
-                "description": "Mark tile with f12 to auto cast wild growth",
-                "author": "Astro",
-                "enabled": false
-            },
-            "Auto Mark MW": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/markmwonposition.lua",
-                "description": "mark tiles with HOME button to trigger mw on walk positions",
-                "author": "saad",
-                "enabled": false
-            }
-        },
-        "Automation": {
-            "Auto Pot": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/HealingPots.lua",
-                "description": "Adds Healing pots under HP tab",
-                "author": "Kratos",
-                "enabled": false
-            },
-            "Toggle floors": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/toggleFloors.lua",
-                "description": "Toggles floors on and off",
-                "author": "saad",
+            "Boss Timer": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/bosses_script.lua",
+                "description": "Live boss timer overlay from Boss Check window",
+                "author": "Immortal",
                 "enabled": false
             },
             "Arrow Exiva": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/exivawitharrow.lua",
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/exivawitharrow.lua",
                 "description": "Points arrow in direction of exiva target",
-                "author": "Kratos",
+                "author": "Immortal",
                 "enabled": false
             },
-            "Key Seller": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/SellKey.lua",
-                "description": "Uses key on items in storage",
-                "author": "Kratos",
-                "enabled": false
-            },
-            "Auto Buff": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/AutoBuff.lua",
-                "description": "Automatically buffs based on orange text",
-                "author": "Kratos",
-                "enabled": false
-            },
-            "Auto Follow": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/AutoFollow.lua",
-                "description": "Automatically follows the leader",
-                "author": "Kratos",
+            "Explorer Points": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/explorer.lua",
+                "description": "Auto uses and marks explorer points on map",
+                "author": "Immortal",
                 "enabled": false
             }
         },
-        "PartyStuff": {
+        "Party": {
             "Auto Party": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/AutoParty.lua",
-                "description": "automatically sets party invite and join",
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/Party.lua",
+                "description": "Full party manager: auto invite, join, leave, share XP, leader list",
                 "author": "Lee",
                 "enabled": false
             },
-            "Party Heal": {
-                "url": "https://raw.githubusercontent.com/GliitchGod/OTCv8-Download-Manager/refs/heads/main/PartyHealing.lua",
-                "description": "Heals party members based on 90% HP",
-                "author": "saad",
+            "Auto Accept Party": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/AcceptPT.lua",
+                "description": "Automatically accepts party invites from nearby players",
+                "author": "Immortal",
+                "enabled": false
+            },
+            "Auto Follow": {
+                "url": "https://raw.githubusercontent.com/Immortal7795/OxyBot/main/AutoFollow.lua",
+                "description": "Automatically follows the party leader",
+                "author": "Immortal",
                 "enabled": false
             }
         }
